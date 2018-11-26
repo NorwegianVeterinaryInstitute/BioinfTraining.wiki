@@ -3,3 +3,5 @@ This page contains the bioinformatics/programming/scripting tips we learned from
 ## Abel Stuff
 * Storage in Abel
 * Running jobs in Abel
+
+General unix tips for Bioinformatics
